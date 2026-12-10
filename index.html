@@ -281,7 +281,9 @@
     .cols .bullets { display: inline; list-style: none; padding-left: 0; }
     .cols .bullets li { display: inline; list-style: none; }
     .cols .bullets li::marker { content: ""; }
-    .cols .bullets li + li::before { content: " · "; }
+    /* The dot ends the line, never starts one: an NBSP glues it to the word
+       before, so a wrapped bullet cannot begin with a stray dot. */
+    .cols .bullets li:not(:last-child)::after { content: "\00a0·"; }
 
     /* Skills as plain words, two columns, no pills. */
     .tags { display: inline; margin: 0; }
