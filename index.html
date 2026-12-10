@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>John Ogletree — Resume</title>
-<meta name="description" content="Resume of John Ogletree, independent developer, designer and creator.">
+<meta name="description" content="Resume of John Ogletree: developer and designer of small, fast, private websites. Service work 2022 to 2025. Open to remote work.">
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light dark">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
@@ -73,6 +73,18 @@
     font-weight: 600;
   }
 
+  /* Email and where I work: always shown, even on a watch. */
+  .contact {
+    margin: 0.7em 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1em 0.7em;
+    font-size: 0.95em;
+    color: var(--muted);
+  }
+
+  .contact a { color: var(--text); }
+
   .summary {
     margin: 0.9em 0 0;
     max-width: 58ch;
@@ -101,7 +113,7 @@
 
   /* Entries: a title and a quiet line of details beside it, folded to one
      column on a narrow screen. */
-  .entry { margin: 0 0 1.15rem; }
+  .entry { margin: 0 0 1.3rem; }
 
   .entry:last-child { margin-bottom: 0; }
 
@@ -119,6 +131,19 @@
 
   .entry p { color: var(--muted); max-width: 60ch; }
 
+  /* What I did in a job, one line each. */
+  .bullets {
+    list-style: disc;
+    margin: 0.5em 0 0;
+    padding-left: 1.1em;
+    color: var(--muted);
+    max-width: 60ch;
+  }
+
+  .bullets li { margin: 0.2em 0; }
+
+  .bullets li::marker { color: var(--line); }
+
   .tags {
     display: flex;
     flex-wrap: wrap;
@@ -133,6 +158,20 @@
     border-radius: 999px;
     padding: 0.15em 0.7em;
     background: var(--surface);
+  }
+
+  /* Skills split into groups, so a reader can find one fast. */
+  .group { margin: 0 0 0.9rem; }
+
+  .group:last-child { margin-bottom: 0; }
+
+  .label {
+    margin: 0;
+    font-size: 0.8em;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--muted);
   }
 
   .links {
@@ -156,11 +195,13 @@
   }
 
   /* Links stay easy to hit on a small touch screen. */
-  .links a, address a {
+  .links a, .contact a {
     display: inline-block;
     padding: 0.35em 0;
     min-height: 2.2em;
   }
+
+  .contact a { padding-top: 0.35em; padding-bottom: 0.35em; }
 
   footer {
     margin-top: 2.4rem;
@@ -170,7 +211,7 @@
     font-size: 0.88em;
   }
 
-  /* A watch: less padding, one column, and the longest words may break. */
+  /* A watch: less padding, one column, and the long lines step aside. */
   @media (max-width: 300px) {
     :root { --pad: 10px; }
     h1 { font-size: 1.7em; }
@@ -218,20 +259,43 @@
 <main>
   <header>
     <h1>John Ogletree</h1>
-    <p class="role">Independent developer, designer and creator</p>
-    <p class="summary">I build small websites and browser tools end to end: design, code, hosting and upkeep. Pages stay fast, work offline, and ask nothing of the visitor — no tracking, no cookies, no code from other sites.</p>
+    <p class="role">Developer and designer of small websites</p>
+    <p class="contact">
+      <a href="mailto:jo783750@gmail.com">jo783750@gmail.com</a>
+      <span>Remote — Georgia, United States</span>
+    </p>
+    <p class="summary">Self-taught developer and designer. I build small websites and browser tools end to end: design, code, hosting and upkeep. I worked in customer service from 2022 to 2025 and now work on the web. My pages stay fast, work offline, and ask nothing of the visitor — no tracking, no cookies, no code from other sites.</p>
   </header>
 
-  <section aria-labelledby="work">
-    <h2 id="work">Work</h2>
+  <section aria-labelledby="experience">
+    <h2 id="experience">Experience</h2>
 
     <div class="entry">
       <div class="entry-head">
         <h3>Independent developer, designer and creator</h3>
         <span class="entry-meta">Self-employed · present</span>
       </div>
-      <p>Design and build the pages myself, from the first sketch to the live site, and keep them running. Plain HTML, CSS and JavaScript, served as files.</p>
+      <ul class="bullets">
+        <li>Design and build each site from the first sketch to the live page, and keep it running.</li>
+        <li>Write plain HTML, CSS and JavaScript, served as files. No framework and no build step.</li>
+        <li>Host the sites on GitHub Pages with my own domain and HTTPS.</li>
+      </ul>
     </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <h3>Cashier, and earlier dishwasher</h3>
+        <span class="entry-meta">Cheeseburger Bobby's · Martinez, Georgia · 2022–2025</span>
+      </div>
+      <ul class="bullets">
+        <li>Started as a dishwasher on part-time hours while I was in high school.</li>
+        <li>Went full-time and became a cashier: served customers and took payments at the counter.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">Projects</h2>
 
     <div class="entry">
       <div class="entry-head">
@@ -269,18 +333,66 @@
 
   <section aria-labelledby="skills">
     <h2 id="skills">Skills</h2>
-    <div class="entry">
+
+    <div class="group">
+      <p class="label">Front end</p>
       <ul class="tags">
         <li>HTML</li>
         <li>CSS</li>
         <li>JavaScript in the browser</li>
         <li>Responsive layout</li>
-        <li>Service workers and offline pages</li>
-        <li>Caching</li>
+        <li>Shadow DOM</li>
         <li>Print styles</li>
         <li>Accessibility</li>
-        <li>Privacy-first pages</li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <p class="label">Hosting</p>
+      <ul class="tags">
         <li>GitHub Pages</li>
+        <li>Custom domain and HTTPS</li>
+        <li>Pages served as files, no build step</li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <p class="label">Offline and speed</p>
+      <ul class="tags">
+        <li>Service workers</li>
+        <li>Offline pages</li>
+        <li>Caching</li>
+        <li>Small pages</li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <p class="label">Privacy</p>
+      <ul class="tags">
+        <li>Pages with no tracking</li>
+        <li>No cookies, no third-party code</li>
+        <li>Content rules for the browser</li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <p class="label">Payments</p>
+      <ul class="tags">
+        <li>PayPal</li>
+        <li>Cash App</li>
+        <li>Venmo</li>
+        <li>Chime</li>
+        <li>Bitcoin</li>
+      </ul>
+    </div>
+
+    <div class="group">
+      <p class="label">Way of working</p>
+      <ul class="tags">
+        <li>Design to live site on my own</li>
+        <li>Customer service</li>
+        <li>Plain English writing</li>
+        <li>Keyboard use</li>
       </ul>
     </div>
   </section>
@@ -301,7 +413,7 @@
   </section>
 
   <footer>
-    <p>This page has no analytics, no cookies and no scripts. It loads nothing from another site. Work history and dates to come.</p>
+    <p>Available for remote work. This page has no analytics, no cookies and no scripts, and it loads nothing from another site.</p>
   </footer>
 </main>
 </body>
