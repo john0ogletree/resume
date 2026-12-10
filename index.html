@@ -19,7 +19,6 @@
     --muted: #5c5c66;
     --line: #e2e2e6;
     --accent: #1f5f4b;
-    --measure: 68ch;
     --pad: clamp(14px, 4vw, 56px);
   }
 
@@ -51,9 +50,9 @@
     overflow-wrap: break-word;
   }
 
+  /* The page runs the full width of the screen, like my other sites. */
   main {
-    max-width: var(--measure);
-    margin: 0 auto;
+    margin: 0;
     padding: var(--pad) var(--pad) calc(var(--pad) * 1.5);
   }
 
@@ -244,7 +243,7 @@
 
   /* A TV: the page stays centred and readable from a sofa. */
   @media (min-width: 1600px) {
-    :root { --measure: 76ch; --pad: 72px; }
+    :root { --pad: 72px; }
     body { line-height: 1.6; }
     main { padding-top: 72px; }
   }
