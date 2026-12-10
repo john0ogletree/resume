@@ -230,12 +230,14 @@
     font-size: 0.88em;
   }
 
-  /* A watch: less padding, one column, and the long lines step aside. */
+  /* A watch: less padding, one column, and the detail line moves under its
+     title so the employer, the city and the dates stay on the page. */
   @media (max-width: 300px) {
     :root { --pad: 10px; }
     h1 { font-size: 1.7em; }
     .summary { display: none; }
-    .entry-meta { display: none; }
+    .entry-head { flex-direction: column; gap: 0.1em; }
+    .entry-meta { font-size: 0.85em; }
     .pairs { grid-template-columns: 1fr; gap: 0.1em 0; }
     .pairs dd { margin-bottom: 0.5em; }
   }
