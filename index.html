@@ -269,16 +269,18 @@
     .contact { font-size: 0.9em; margin-top: 0.3em; }
     .contact span::before { content: " · "; }
     .summary { display: none; }
-    h2 { margin: 0.35rem 0 0.15rem; }
-    .entry { margin-bottom: 0.28rem; break-inside: avoid; }
-    .entry p { display: none; }
+    h2 { margin: 0.28rem 0 0.12rem; }
+    .entry { margin-bottom: 0.2rem; break-inside: avoid; }
+    /* The short description stays on paper now that the page has room. */
+    .entry p { font-size: 0.85em; margin: 0.02em 0 0; line-height: 1.1; color: #444; }
     .bullets { margin-top: 0.1em; font-size: 0.95em; }
     .intro { display: none; }
 
     /* Two columns, with the bullets as running text. */
     .cols, .skillcols { column-count: 2; column-gap: 16px; }
     .cols .entry { break-inside: avoid; }
-    .cols .bullets { display: inline; list-style: none; padding-left: 0; }
+    /* The bullets keep their own line, just below the description. */
+    .cols .bullets { display: block; list-style: none; padding-left: 0; margin-top: 0.16em; }
     .cols .bullets li { display: inline; list-style: none; }
     .cols .bullets li::marker { content: ""; }
     /* The dot ends the line, never starts one: an NBSP glues it to the word
@@ -386,7 +388,7 @@
       </div>
       <p>The week before Thanksgiving, volunteers pack gift boxes with the food for a Thanksgiving meal, and add a frozen turkey as each Storehouse client arrives.</p>
       <ul class="bullets">
-        <li>Volunteer on the morning of the giveaway, 9:00 to 11:00 am.</li>
+        <li>Volunteer on the morning of the giveaway, 9:00 to 11:00&nbsp;am.</li>
         <li>The boxes go to Storehouse clients, the same people the Monday pantry serves.</li>
       </ul>
     </div>
