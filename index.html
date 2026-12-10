@@ -249,8 +249,13 @@
     main { padding-top: 72px; }
   }
 
-  /* Printing to paper or PDF: black on white, no pills, full links. */
+  /* Printing to paper or PDF: black on white, and one A4 page. The pills
+     become plain words, the volunteer blocks run in two columns, and the
+     long descriptions step aside so the jobs, the volunteer work and the
+     school fit. */
   @media print {
+    @page { margin: 12mm; }
+
     :root {
       --bg: #ffffff;
       --surface: #ffffff;
@@ -259,18 +264,47 @@
       --line: #bbbbbb;
       --accent: #000000;
     }
-    body { font-size: 10.5pt; }
+
+    body { font-size: 8.8pt; line-height: 1.18; }
     main { max-width: none; padding: 0; }
-    h2 { margin-top: 1.1rem; }
-    .entry { break-inside: avoid; }
-    .tags li { border: 1px solid #ccc; }
+    h1 { font-size: 1.35em; }
+    .role { font-size: 0.95em; margin-top: 0.15em; }
+    .contact { font-size: 0.9em; margin-top: 0.3em; }
+    .contact span::before { content: " · "; }
+    .summary { display: none; }
+    h2 { margin: 0.35rem 0 0.15rem; }
+    .entry { margin-bottom: 0.28rem; break-inside: avoid; }
+    .entry p { display: none; }
+    .bullets { margin-top: 0.1em; font-size: 0.95em; }
+    .intro { display: none; }
+
+    /* Two columns, with the bullets as running text. */
+    .cols, .skillcols { column-count: 2; column-gap: 16px; }
+    .cols .entry { break-inside: avoid; }
+    .cols .bullets { display: inline; list-style: none; }
+    .cols .bullets li { display: inline; list-style: none; }
+    .cols .bullets li::marker { content: ""; }
+    .cols .bullets li + li::before { content: " · "; }
+
+    /* Skills as plain words, two columns, no pills. */
+    .tags { display: inline; margin: 0; }
+    .tags li { display: inline; border: 0; background: none; padding: 0; font-size: 1em; color: #333; }
+    .tags li + li::before { content: ", "; }
+    .label { display: inline; font-size: 1em; }
+    .group { margin-bottom: 0.15rem; }
+    section[aria-labelledby="projects"] .tags { display: none; }
+
     a { text-decoration: none; }
-    a[href^="http"]::after {
-      content: " (" attr(href) ")";
-      color: #555;
-      font-size: 0.85em;
-      word-break: break-all;
-    }
+    .links { gap: 0 0.7em; }
+    .links a, .contact a { min-height: 0; padding: 0.15em 0; }
+
+    /* Languages on one line. */
+    .pairs { display: inline; }
+    .pairs dt, .pairs dd { display: inline; margin: 0; }
+    .pairs dd + dt::before { content: " · "; }
+
+    footer { margin-top: 0.4rem; padding-top: 0.2rem; }
+    footer p + p { display: none; }
   }
 
   @media (prefers-reduced-motion: no-preference) {
@@ -334,6 +368,7 @@
   <section aria-labelledby="volunteer">
     <h2 id="volunteer">Volunteer</h2>
     <p class="intro">I grew up in Vineyard Church of Augusta, so I have helped with its outreach for as long as I can remember. I still help with several of them today.</p>
+    <div class="cols">
 
     <div class="entry">
       <div class="entry-head">
@@ -395,6 +430,7 @@
         <li>The teachers rotate weekly, so every week has a different set in every room.</li>
       </ul>
     </div>
+    </div>
   </section>
 
   <section aria-labelledby="education">
@@ -447,6 +483,7 @@
 
   <section aria-labelledby="skills">
     <h2 id="skills">Skills</h2>
+    <div class="skillcols">
 
     <div class="group">
       <p class="label">Front end</p>
@@ -527,6 +564,7 @@
         <li>Plain English writing</li>
         <li>Keyboard use</li>
       </ul>
+    </div>
     </div>
   </section>
 
