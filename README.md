@@ -43,3 +43,9 @@ The shot above shows that A4 page as a sheet on a light desk, in a frame I drew.
 The screenshots live in the `media` repo, served at `media.jao.life`. They show the live page inside a frame drawn in Firefox at the size of each screen, once in light mode and once in dark mode. They are pictures of the page in a frame I drew, not photos of real devices.
 
 The print shots follow the same idea: the print view sits on a drawn sheet of A4 paper, and the second one is a closer look at the top of that sheet.
+
+## Adding a picture
+
+1. Put the file in the `resume/` folder of the `media` repo. Name it like the others: `<device>-<light|dark>.png`.
+2. Add it to the grid in `index.html` of the `media` repo.
+3. Add it here with the same name: `https://media.jao.life/resume/<name>.png`.
