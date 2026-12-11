@@ -10,12 +10,12 @@ Every line on it is my own words, or comes from a public page of my church.
 
 ## One page, every screen
 
-| | Watch, 200 × 200 | Phone, 390 × 844 | Tablet, 844 × 1125 |
+| | Watch, 200 × 200 | Phone, 390 × 852 | Tablet, 844 × 1080 |
 | --- | --- | --- | --- |
 | Light | <img src="screenshots/watch-light.png" width="110" alt="Resume on a watch in light mode"> | <img src="screenshots/phone-light.png" width="170" alt="Resume on a phone in light mode"> | <img src="screenshots/tablet-light.png" width="240" alt="Resume on a tablet in light mode"> |
 | Dark | <img src="screenshots/watch-dark.png" width="110" alt="Resume on a watch in dark mode"> | <img src="screenshots/phone-dark.png" width="170" alt="Resume on a phone in dark mode"> | <img src="screenshots/tablet-dark.png" width="240" alt="Resume on a tablet in dark mode"> |
 
-| | Laptop, 1280 × 800 | TV, 1920 × 1080 |
+| | Laptop, 1280 × 800 | TV, 1920 × 1100 |
 | --- | --- | --- |
 | Light | <img src="screenshots/laptop-light.png" width="400" alt="Resume on a laptop in light mode"> | <img src="screenshots/tv-light.png" width="400" alt="Resume on a TV in light mode"> |
 | Dark | <img src="screenshots/laptop-dark.png" width="400" alt="Resume on a laptop in dark mode"> | <img src="screenshots/tv-dark.png" width="400" alt="Resume on a TV in dark mode"> |
