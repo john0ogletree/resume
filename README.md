@@ -10,9 +10,13 @@ Every line on it is my own words, or comes from a public page of my church.
 
 ## One page, every screen
 
-| Watch, 200 px | Phone, 390 px | Tablet, 844 px | TV, 1920 px |
-| --- | --- | --- | --- |
-| <img src="screenshots/watch.png" width="150" alt="Resume on a watch"> | <img src="screenshots/phone.png" width="220" alt="Resume on a phone"> | <img src="screenshots/tablet.png" width="320" alt="Resume on a tablet"> | <img src="screenshots/tv.png" width="380" alt="Resume on a TV"> |
+| Watch, 200 × 200 | Phone, 390 × 844 | Tablet, 844 × 1125 |
+| --- | --- | --- |
+| <img src="screenshots/watch.png" width="120" alt="Resume on a watch"> | <img src="screenshots/phone.png" width="170" alt="Resume on a phone"> | <img src="screenshots/tablet.png" width="250" alt="Resume on a tablet"> |
+
+| Laptop, 1280 × 800 | TV, 1920 × 1080 |
+| --- | --- |
+| <img src="screenshots/laptop.png" width="420" alt="Resume on a laptop"> | <img src="screenshots/tv.png" width="420" alt="Resume on a TV"> |
 
 The summary is hidden below 300 px wide, so a watch keeps its space for the jobs. The other text is the same at every size.
 
@@ -30,4 +34,6 @@ On paper the page becomes plain text, the volunteer blocks run in two columns, a
 2. Keep it one file: no scripts, no outside requests.
 3. Check the print view at 703 px wide (A4 less 12 mm margins on each side) and keep it under 1032 px tall.
 
-The screenshots in `screenshots/` come from the live page in Firefox. The print shots use 2× pixels so the small text stays sharp.
+The screenshots in `screenshots/` show the live page inside a frame drawn in Firefox at the size of each screen. They are pictures of the page in a frame I drew, not photos of real devices. The frame page stays outside this repo, so the site still has no build step.
+
+The print shots show the print view at 2× pixels, so the small text stays sharp.
