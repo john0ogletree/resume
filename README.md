@@ -24,6 +24,12 @@ Each screen has a light and a dark shot, in a frame the size of that screen.
 
 The summary is hidden below 300 px wide, so a watch keeps its space for the jobs. The other text is the same at every size.
 
+## Phone sizes
+
+<img src="https://media.jao.life/resume/phones.png" width="760" alt="The resume on six phone sizes, from the iPhone 4 to the Surface Duo">
+
+iPhone 4 (320 × 480), iPhone SE (375 × 667), iPhone 15 (393 × 852), iPhone 15 Pro Max (430 × 932), Galaxy Z Flip (415 × 1015) and Surface Duo (540 × 720). Every phone is drawn at the same scale, so a 320 px phone looks smaller than a 540 px one.
+
 ## Print
 
 <img src="https://media.jao.life/resume/print-a4.png" width="520" alt="The print view on one A4 page">
