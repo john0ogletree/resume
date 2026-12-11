@@ -10,13 +10,17 @@ Every line on it is my own words, or comes from a public page of my church.
 
 ## One page, every screen
 
-| Watch, 200 × 200 | Phone, 390 × 844 | Tablet, 844 × 1125 |
-| --- | --- | --- |
-| <img src="screenshots/watch.png" width="120" alt="Resume on a watch"> | <img src="screenshots/phone.png" width="170" alt="Resume on a phone"> | <img src="screenshots/tablet.png" width="250" alt="Resume on a tablet"> |
+| | Watch, 200 × 200 | Phone, 390 × 844 | Tablet, 844 × 1125 |
+| --- | --- | --- | --- |
+| Light | <img src="screenshots/watch-light.png" width="110" alt="Resume on a watch in light mode"> | <img src="screenshots/phone-light.png" width="170" alt="Resume on a phone in light mode"> | <img src="screenshots/tablet-light.png" width="240" alt="Resume on a tablet in light mode"> |
+| Dark | <img src="screenshots/watch-dark.png" width="110" alt="Resume on a watch in dark mode"> | <img src="screenshots/phone-dark.png" width="170" alt="Resume on a phone in dark mode"> | <img src="screenshots/tablet-dark.png" width="240" alt="Resume on a tablet in dark mode"> |
 
-| Laptop, 1280 × 800 | TV, 1920 × 1080 |
-| --- | --- |
-| <img src="screenshots/laptop.png" width="420" alt="Resume on a laptop"> | <img src="screenshots/tv.png" width="420" alt="Resume on a TV"> |
+| | Laptop, 1280 × 800 | TV, 1920 × 1080 |
+| --- | --- | --- |
+| Light | <img src="screenshots/laptop-light.png" width="400" alt="Resume on a laptop in light mode"> | <img src="screenshots/tv-light.png" width="400" alt="Resume on a TV in light mode"> |
+| Dark | <img src="screenshots/laptop-dark.png" width="400" alt="Resume on a laptop in dark mode"> | <img src="screenshots/tv-dark.png" width="400" alt="Resume on a TV in dark mode"> |
+
+Each screen has a light and a dark shot, in a frame the size of that screen.
 
 The summary is hidden below 300 px wide, so a watch keeps its space for the jobs. The other text is the same at every size.
 
@@ -36,6 +40,6 @@ The shot above shows that A4 page as a sheet on a light desk, in a frame I drew.
 2. Keep it one file: no scripts, no outside requests.
 3. Check the print view at 703 px wide (A4 less 12 mm margins on each side) and keep it under 1032 px tall.
 
-The screenshots in `screenshots/` show the live page inside a frame drawn in Firefox at the size of each screen. They are pictures of the page in a frame I drew, not photos of real devices. The frame page stays outside this repo, so the site still has no build step.
+The screenshots in `screenshots/` show the live page inside a frame drawn in Firefox at the size of each screen, once in light mode and once in dark mode. They are pictures of the page in a frame I drew, not photos of real devices. The frame page stays outside this repo, so the site still has no build step.
 
 The print shots follow the same idea: the print view sits on a drawn sheet of A4 paper, and the second one is a closer look at the top of that sheet.
