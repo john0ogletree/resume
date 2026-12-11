@@ -26,7 +26,9 @@ The summary is hidden below 300 px wide, so a watch keeps its space for the jobs
 
 On paper the page becomes plain text, the volunteer blocks run in two columns, and the short descriptions stay in place. With 12 mm margins the page takes 1010 px of the 1032 px that fit on A4. It stays on one page with 22 px to spare.
 
-<img src="screenshots/print-head.png" width="520" alt="Top of the print view">
+The shot above shows that A4 page as a sheet on a light desk, in a frame I drew. The next one is the top of the same sheet, closer, so you can read the small text.
+
+<img src="screenshots/print-head.png" width="520" alt="Top of the printed sheet">
 
 ## How to change it
 
@@ -36,4 +38,4 @@ On paper the page becomes plain text, the volunteer blocks run in two columns, a
 
 The screenshots in `screenshots/` show the live page inside a frame drawn in Firefox at the size of each screen. They are pictures of the page in a frame I drew, not photos of real devices. The frame page stays outside this repo, so the site still has no build step.
 
-The print shots show the print view at 2× pixels, so the small text stays sharp.
+The print shots follow the same idea: the print view sits on a drawn sheet of A4 paper, and the second one is a closer look at the top of that sheet.
