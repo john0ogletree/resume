@@ -46,6 +46,12 @@ The shot above shows that A4 page as a sheet on a light desk, in a frame I drew.
 
 <img src="https://media.jao.life/resume/print-head.png" width="520" alt="Top of the printed sheet">
 
+## Share card
+
+<img src="https://media.jao.life/resume/og.png" width="520" alt="The share card for the page">
+
+This is `resume/og.png` in the `media` repo, 1200 × 630. It is the image that other sites show when a link to resume.jao.life is shared.
+
 The screenshots live in the `media` repo, served at `media.jao.life`. They show the live page inside a frame drawn in Firefox at the size of each screen, once in light mode and once in dark mode. They are pictures of the page in a frame I drew, not photos of real devices.
 
 The print shots follow the same idea: the print view sits on a drawn sheet of A4 paper, and the second one is a closer look at the top of that sheet.
