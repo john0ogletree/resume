@@ -4,6 +4,12 @@ Notable changes to resume.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-15
 
+### 09:28–09:36 UTC
+
+- Add the tip card, the tip dialog and the EAS banner, and update the summary, footer and README to name those outside files.
+- Allow the banner and tip scripts, inline dialog styles and the banner reset script hash in the content security policy.
+- Clear the banner hide choice on each visit in the service worker and keep the tip card and banner off the printed page.
+
 ### 09:10–09:20 UTC
 
 - Add a service worker and a content security policy hash so the page opens with no network.

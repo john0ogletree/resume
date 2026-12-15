@@ -4,7 +4,7 @@ My resume at [resume.jao.life](https://resume.jao.life).
 
 ## What this is
 
-Two files: `index.html` and `sw.js`. It has no analytics, no cookies, no third-party scripts and no font files. Its styles come from the shared stylesheet at `css.jao.life`; that is the only other request. A small service worker keeps the page and that stylesheet in the browser, so it also opens with no network. It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark setting of the device, and prints on one A4 page.
+Two files: `index.html` and `sw.js`. It has no analytics, no cookies, no third-party scripts and no font files. Its styles come from the shared stylesheet at `css.jao.life`. It also loads the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it. The service worker keeps the page and its stylesheet in the browser, so the page also opens with no network, and clears the banner's saved hide choice so the strip shows again on each visit. It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark setting of the device, and prints on one A4 page. The tip card and banner stay off the printed page.
 
 Every line on it is my own words, or comes from a public page of my church.
 
