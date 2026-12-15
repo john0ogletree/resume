@@ -4,6 +4,12 @@ Notable changes to resume.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-15
 
+### 12:21 UTC
+
+- Remove the framed resume device pictures and footer shots from the media repo.
+- Update the media index and README to keep only the remaining phone and print pictures, and note that the pictures are static with no rebuild tool.
+- Remove the device picture links and rename the README heading to "Screen sizes".
+
 ### 10:08 UTC
 
 - Load the email address, the temporary email note and the footer link from the shared data file at data.jao.life.
