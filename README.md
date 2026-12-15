@@ -4,7 +4,7 @@ My resume at [resume.jao.life](https://resume.jao.life).
 
 ## What this is
 
-Two files: `index.html` and `sw.js`. It has no analytics, no cookies, no third-party scripts and no font files. Its styles come from the shared stylesheet at `css.jao.life`. It also loads the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it. The service worker keeps the page and its stylesheet in the browser, so the page also opens with no network, and clears the banner's saved hide choice so the strip shows again on each visit. It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark setting of the device, and prints on one A4 page. The tip card and banner stay off the printed page. The footer links to `privacy.jao.life`. The email line notes that the address is temporary until my own email service is back online.
+Two files: `index.html` and `sw.js`. It has no analytics, no cookies, no third-party scripts and no font files. Its styles come from the shared stylesheet at `css.jao.life`. It also loads the shared data script at `data.jao.life`, which fills the email address, the temporary email note and the footer link, the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it. The service worker keeps the page, its stylesheet and the shared data files in the browser, so the page also opens with no network, and clears the banner's saved hide choice so the strip shows again on each visit. It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark setting of the device, and prints on one A4 page. The tip card and banner stay off the printed page. The footer links to `privacy.jao.life`, from the shared data file. The email line carries the temporary email note.
 
 Every line on it is my own words, or comes from a public page of my church.
 
@@ -58,4 +58,4 @@ The print shots follow the same idea: the print view sits on a drawn sheet of A4
 
 ## Files
 
-`index.html`, `sw.js` and `CNAME`. The cache is named `resume-page-v1`; change that name when the page changes in a way the old copy must not keep.
+`index.html`, `sw.js` and `CNAME`. The cache is named `resume-page-v2`; change that name when the page changes in a way the old copy must not keep.

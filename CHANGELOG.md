@@ -4,6 +4,11 @@ Notable changes to resume.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-15
 
+### 10:08 UTC
+
+- Load the email address, the temporary email note and the footer link from the shared data file at data.jao.life.
+- Allow data.jao.life in the content security policy and keep the shared data files for offline use in the service worker.
+
 ### 10:01 UTC
 
 - Add the temporary email note next to the email address.
