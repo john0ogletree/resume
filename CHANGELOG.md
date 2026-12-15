@@ -4,6 +4,10 @@ Notable changes to resume.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-15
 
+### 09:44–10:05 UTC
+
+- Link to the privacy policy at privacy.jao.life in the footer.
+
 ### 09:28–09:36 UTC
 
 - Add the tip card, the tip dialog and the EAS banner, and update the summary, footer and README to name those outside files.
