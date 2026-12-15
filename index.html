@@ -22,313 +22,11 @@
 <meta name="twitter:image" content="https://media.jao.life/resume/og.png">
 <meta name="referrer" content="no-referrer">
 <meta name="color-scheme" content="light dark">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life; img-src data:; base-uri 'none'; form-action 'none'">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111111'/%3E%3Ctext x='16' y='23' font-family='sans-serif' font-size='17' font-weight='600' fill='%23fff' text-anchor='middle'%3EJ%3C/text%3E%3C/svg%3E">
-<style>
-  /* One page, no other files: the style is here, there are no images, and
-     nothing is loaded from another site. */
-  :root {
-    --bg: #fbfbfa;
-    --surface: #ffffff;
-    --text: #17171a;
-    --muted: #5c5c66;
-    --line: #e2e2e6;
-    --accent: #1f5f4b;
-    --pad: clamp(14px, 4vw, 56px);
-  }
-
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #101012;
-      --surface: #17171a;
-      --text: #ededf0;
-      --muted: #9a9aa4;
-      --line: #2a2a30;
-      --accent: #7fd0b0;
-    }
-  }
-
-  *, *::before, *::after { box-sizing: border-box; }
-
-  html { -webkit-text-size-adjust: 100%; }
-
-  /* The base text grows with the screen: about 16px on a phone, 12px on a
-     watch, about 20px on a TV. Every other size is in em, so it follows. */
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--text);
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size: clamp(12px, 0.55vw + 9px, 20px);
-    line-height: 1.55;
-    -webkit-font-smoothing: antialiased;
-    overflow-wrap: break-word;
-  }
-
-  /* The page runs the full width of the screen, like my other sites. */
-  main {
-    margin: 0;
-    padding: var(--pad) var(--pad) calc(var(--pad) * 1.5);
-  }
-
-  header { margin-bottom: 1.6rem; }
-
-  h1 {
-    margin: 0;
-    font-size: 2.1em;
-    line-height: 1.1;
-    letter-spacing: -0.015em;
-  }
-
-  .role {
-    margin: 0.35em 0 0;
-    font-size: 1.05em;
-    color: var(--accent);
-    font-weight: 600;
-  }
-
-  /* Email and where I work: always shown, even on a watch. */
-  .contact {
-    margin: 0.7em 0 0;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.1em 0.7em;
-    font-size: 0.95em;
-    color: var(--muted);
-  }
-
-  .contact a { color: var(--text); }
-
-  .summary {
-    margin: 0.9em 0 0;
-    color: var(--muted);
-  }
-
-  h2 {
-    margin: 2rem 0 0.75rem;
-    font-size: 0.78em;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--muted);
-    border-bottom: 1px solid var(--line);
-    padding-bottom: 0.5em;
-  }
-
-  h3 {
-    margin: 0;
-    font-size: 1.05em;
-    line-height: 1.3;
-  }
-
-  p { margin: 0.45em 0 0; }
-
-  ul { margin: 0; padding: 0; list-style: none; }
-
-  /* Entries: a title and a quiet line of details beside it, folded to one
-     column on a narrow screen. */
-  .entry { margin: 0 0 1.3rem; }
-
-  .entry:last-child { margin-bottom: 0; }
-
-  .entry-head {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0.2em 0.75em;
-  }
-
-  .entry-meta {
-    color: var(--muted);
-    font-size: 0.9em;
-  }
-
-  .entry p { color: var(--muted); }
-
-  /* A short line under a heading, before the entries. */
-  .intro { margin: 0 0 1.2rem; color: var(--muted); }
-
-  /* What I did in a job, one line each. */
-  .bullets {
-    list-style: disc;
-    margin: 0.5em 0 0;
-    padding-left: 1.1em;
-    color: var(--muted);
-  }
-
-  .bullets li { margin: 0.2em 0; }
-
-  .bullets li::marker { color: var(--line); }
-
-  .tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4em;
-    margin-top: 0.6em;
-  }
-
-  .tags li {
-    font-size: 0.85em;
-    color: var(--muted);
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    padding: 0.15em 0.7em;
-    background: var(--surface);
-  }
-
-  /* Skills split into groups, so a reader can find one fast. */
-  .group { margin: 0 0 0.9rem; }
-
-  .group:last-child { margin-bottom: 0; }
-
-  .label {
-    margin: 0;
-    font-size: 0.8em;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    font-weight: 600;
-    color: var(--muted);
-  }
-
-  /* Two named lines, so a reader does not mix up spoken and code languages. */
-  .pairs {
-    display: grid;
-    grid-template-columns: max-content 1fr;
-    gap: 0.35em 1em;
-    margin: 0;
-  }
-
-  .pairs dt {
-    color: var(--muted);
-    font-weight: 600;
-    font-size: 0.9em;
-  }
-
-  .pairs dd { margin: 0; }
-
-  .links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5em 1.1em;
-  }
-
-  a {
-    color: var(--text);
-    text-underline-offset: 0.2em;
-    text-decoration-color: var(--line);
-  }
-
-  a:hover { text-decoration-color: currentColor; }
-
-  a:focus-visible {
-    outline: 2px solid var(--accent);
-    outline-offset: 3px;
-    border-radius: 2px;
-  }
-
-  /* Links stay easy to hit on a small touch screen. */
-  .links a, .contact a {
-    display: inline-block;
-    padding: 0.35em 0;
-    min-height: 2.2em;
-  }
-
-  .contact a { padding-top: 0.35em; padding-bottom: 0.35em; }
-
-  footer {
-    margin-top: 2.4rem;
-    padding-top: 1rem;
-    border-top: 1px solid var(--line);
-    color: var(--muted);
-    font-size: 0.88em;
-  }
-
-  /* A watch: less padding, one column, and the detail line moves under its
-     title so the employer, the city and the dates stay on the page. */
-  @media (max-width: 300px) {
-    :root { --pad: 10px; }
-    h1 { font-size: 1.7em; }
-    .summary { display: none; }
-    .entry-head { flex-direction: column; gap: 0.1em; }
-    .entry-meta { font-size: 0.85em; }
-    .pairs { grid-template-columns: 1fr; gap: 0.1em 0; }
-    .pairs dd { margin-bottom: 0.5em; }
-  }
-
-  /* A TV: the page stays centred and readable from a sofa. */
-  @media (min-width: 1600px) {
-    :root { --pad: 72px; }
-    body { line-height: 1.6; }
-    main { padding-top: 72px; }
-  }
-
-  /* Printing to paper or PDF: black on white, and one A4 page. The pills
-     become plain words, the volunteer blocks run in two columns, and the
-     long descriptions step aside so the jobs, the volunteer work and the
-     school fit. */
-  @media print {
-    @page { margin: 12mm; }
-
-    :root {
-      --bg: #ffffff;
-      --surface: #ffffff;
-      --text: #000000;
-      --muted: #333333;
-      --line: #bbbbbb;
-      --accent: #000000;
-    }
-
-    body { font-size: 8.8pt; line-height: 1.15; }
-    main { max-width: none; padding: 0; }
-    h1 { font-size: 1.35em; }
-    .role { font-size: 0.95em; margin-top: 0.15em; }
-    .contact { font-size: 0.9em; margin-top: 0.3em; }
-    .contact span::before { content: " · "; }
-    .summary { font-size: 0.8em; line-height: 1.15; margin: 0.12em 0 0; }
-    h2 { margin: 0.2rem 0 0.08rem; }
-    .entry { margin-bottom: 0.16rem; break-inside: avoid; }
-    /* The short description stays on paper now that the page has room. */
-    .entry p { font-size: 0.85em; margin: 0.02em 0 0; line-height: 1.1; color: #444; }
-    .bullets { margin-top: 0.1em; font-size: 0.95em; }
-    .intro { font-size: 0.8em; margin: 0.05em 0 0; }
-
-    /* Two columns, with the bullets as running text. */
-    .cols, .skillcols { column-count: 2; column-gap: 16px; }
-    .cols .entry { break-inside: avoid; }
-    /* The bullets keep their own line, just below the description. */
-    .cols .bullets { display: block; list-style: none; padding-left: 0; margin-top: 0.16em; }
-    .cols .bullets li { display: inline; list-style: none; }
-    .cols .bullets li::marker { content: ""; }
-    /* The dot ends the line, never starts one: an NBSP glues it to the word
-       before, so a wrapped bullet cannot begin with a stray dot. */
-    .cols .bullets li:not(:last-child)::after { content: "\00a0·"; }
-
-    /* Skills as plain words, two columns, no pills. */
-    .tags { display: inline; margin: 0; }
-    .tags li { display: inline; border: 0; background: none; padding: 0; font-size: 1em; color: #333; }
-    .tags li + li::before { content: ", "; }
-    .label { display: inline; font-size: 1em; }
-    .group { margin-bottom: 0.15rem; }
-    section[aria-labelledby="projects"] .tags { display: none; }
-
-    a { text-decoration: none; }
-    .links { gap: 0 0.7em; }
-    .links a, .contact a { min-height: 0; padding: 0.15em 0; }
-
-    /* Languages on one line. */
-    .pairs { display: inline; }
-    .pairs dt, .pairs dd { display: inline; margin: 0; }
-    .pairs dd + dt::before { content: " · "; }
-
-    footer { margin-top: 0.4rem; padding-top: 0.2rem; }
-    footer p + p { display: none; }
-  }
-
-  @media (prefers-reduced-motion: no-preference) {
-    a { transition: text-decoration-color 0.15s ease; }
-  }
-</style>
+<link rel="stylesheet" href="https://css.jao.life/global.css?v=1">
 </head>
-<body>
+<body class="page-resume">
 <main>
   <header>
     <h1>John Ogletree</h1>
@@ -337,7 +35,7 @@
       <a href="mailto:jo783750@gmail.com">jo783750@gmail.com</a>
       <span>Remote — Georgia, United States</span>
     </p>
-    <p class="summary">Self-taught developer and designer. I build small websites and browser tools end to end: design, code, hosting and upkeep. I started freelancing in 2018, at 15, and I also worked in customer service from 2022 to 2025. My pages load nothing from another site and set no cookies.</p>
+    <p class="summary">Self-taught developer and designer. I build small websites and browser tools end to end: design, code, hosting and upkeep. I started freelancing in 2018, at 15, and I also worked in customer service from 2022 to 2025. My pages set no cookies and load only my own shared stylesheet.</p>
   </header>
 
   <section aria-labelledby="experience">
@@ -487,7 +185,7 @@
         <h3>resume.jao.life</h3>
         <span class="entry-meta">This page · one file</span>
       </div>
-      <p>One HTML file with no scripts and no other files. It reads from a smartwatch to a TV, follows the light or dark setting of the device, and prints cleanly on paper.</p>
+      <p>One HTML file and a shared stylesheet, with no scripts. It reads from a smartwatch to a TV, follows the light or dark setting of the device, and prints cleanly on paper.</p>
       <ul class="tags">
         <li>Responsive</li><li>Print</li><li>Accessibility</li><li>No tracking</li>
       </ul>
@@ -604,7 +302,7 @@
 
   <footer>
     <p>Open to remote work, full-time or freelance. Write to me any time.</p>
-    <p>This page has no analytics, no cookies and no scripts, and it loads nothing from another site.</p>
+    <p>This page has no analytics, no cookies and no scripts. Its only outside file is my shared stylesheet.</p>
   </footer>
 </main>
 </body>
