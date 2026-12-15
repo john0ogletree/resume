@@ -4,6 +4,10 @@ Notable changes to resume.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-15
 
+### 10:01 UTC
+
+- Add the temporary email note next to the email address.
+
 ### 09:44–10:05 UTC
 
 - Link to the privacy policy at privacy.jao.life in the footer.
