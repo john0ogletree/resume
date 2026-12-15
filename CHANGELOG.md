@@ -1,28 +1,60 @@
 # Changelog
 
-Notable changes to resume.jao.life. Dates are newest first.
+Notable changes to resume.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-15
 
-- Load the shared stylesheet, remove its version parameter, and use utility classes.
+### 05:26 UTC
+
+- Use utility classes in the resume page.
+
+### 04:34–04:41 UTC
+
+- Load the shared stylesheet and remove its version parameter.
 
 ## 2026-12-13
+
+### 17:09 UTC
 
 - Preconnect to the jao.life pages linked from the resume.
 
 ## 2026-12-12
+
+### 00:46–00:57 UTC
 
 - Show a share card when the resume is shared.
 - Keep only the page and the README.
 
 ## 2026-12-11
 
-- Add light and dark screenshots for each screen, plus phone and Android sizes, from media.jao.life.
-- Add a print-view picture and README notes.
+### 02:38–02:50 UTC
+
+- Load the pictures from media.jao.life and say how to add a picture.
+- Show the page on six phone sizes and four Android sizes.
+
+### 02:02–02:32 UTC
+
+- Show the resume in a frame for each screen and the print view on a drawn sheet.
+- Give every screen a light and a dark shot, and keep the fold off the text in the shots.
 
 ## 2026-12-10
 
+### 22:43–23:41 UTC
+
+- Add a README with screenshots of the page and the print view.
+- Add the contributing rules the other repo has.
+
+### 21:59–22:23 UTC
+
+- Cut lines that could not be backed up and correct the church details.
+- Fix the print bullets, keep 11:00 am together, and print the summary and volunteer intro too.
+
+### 21:05–21:30 UTC
+
+- Run the page and the text the full width of the screen.
+- Say what the no-outside-code rule means.
+
+### 18:44–20:58 UTC
+
 - Add the resume as one self-contained page with work, education, skills, languages and volunteer history.
-- Fit the print view on one A4 sheet and fix print layout.
-- Add the full-width layout and short-screen detail handling.
-- Add the README and contributing rules.
+- Keep the detail line on a watch, list Brink POS, fit the print view on one A4 sheet, fix the printed volunteer text, add the COVID lines and say how to get in touch.
