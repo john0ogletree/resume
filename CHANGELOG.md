@@ -4,6 +4,11 @@ Notable changes to resume.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-15
 
+### 16:58 UTC
+
+- Let the text grow to 24 px and the side padding grow on screens wider than 1600 px.
+- Update the README screen sizes note.
+
 ### 12:21 UTC
 
 - Remove the framed resume device pictures and footer shots from the media repo.
