@@ -4,7 +4,7 @@ My resume at [resume.jao.life](https://resume.jao.life).
 
 ## What this is
 
-One file: `index.html`. It has no scripts, no font or style files, and no other requests. It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark setting of the device, and prints on one A4 page.
+One file: `index.html`. It has no scripts and no font files. Its styles come from the shared stylesheet at `css.jao.life`; that is the only other request. It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark setting of the device, and prints on one A4 page.
 
 Every line on it is my own words, or comes from a public page of my church.
 
