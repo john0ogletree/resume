@@ -8,7 +8,7 @@ Two files: `index.html` and `sw.js`. It has no analytics, no cookies, no third-p
 
 Every line on it is my own words, or comes from a public page of my church.
 
-## One page, every screen
+## Screen sizes
 
 The summary is hidden below 300 px wide, so a watch keeps its space for the jobs. The other text is the same at every size.
 
