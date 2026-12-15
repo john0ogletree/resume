@@ -4,6 +4,12 @@ Notable changes to resume.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-15
 
+### 09:10–09:20 UTC
+
+- Add a service worker and a content security policy hash so the page opens with no network.
+- Match the dark palette and font stack of the other sites, add theme-colour metas and remove the unused media preconnect.
+- Say "no tracking" in the footer and describe the worker in the README.
+
 ### 05:26 UTC
 
 - Use utility classes in the resume page.
