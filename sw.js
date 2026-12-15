@@ -1,8 +1,8 @@
 // Keeps the resume page itself so it opens with no network.
 // The page has no tracking scripts; its styles and banner come from my own domains.
 
-const CACHE = 'resume-page-v2';
-const CSS = 'https://css.jao.life/global.css';
+const CACHE = 'resume-page-v3';
+const CSS = 'https://css.jao.life/kernel.css';
 const DATA_SCRIPT = 'https://data.jao.life/site.js';
 const DATA_JSON = 'https://data.jao.life/site.json';
 const SHARED = [DATA_SCRIPT, DATA_JSON];
