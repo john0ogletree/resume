@@ -4,7 +4,7 @@ My resume at [resume.jao.life](https://resume.jao.life).
 
 ## What this is
 
-One file: `index.html`. It has no scripts and no font files. Its styles come from the shared stylesheet at `css.jao.life`; that is the only other request. It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark setting of the device, and prints on one A4 page.
+Two files: `index.html` and `sw.js`. It has no analytics, no cookies, no third-party scripts and no font files. Its styles come from the shared stylesheet at `css.jao.life`; that is the only other request. A small service worker keeps the page and that stylesheet in the browser, so it also opens with no network. It opens from a smartwatch, a phone, a tablet or a TV, follows the light or dark setting of the device, and prints on one A4 page.
 
 Every line on it is my own words, or comes from a public page of my church.
 
@@ -55,3 +55,7 @@ This is `resume/og.png` in the `media` repo, 1200 × 630. It is the image that o
 The screenshots live in the `media` repo, served at `media.jao.life`. They show the live page inside a frame drawn in Firefox at the size of each screen, once in light mode and once in dark mode. They are pictures of the page in a frame I drew, not photos of real devices.
 
 The print shots follow the same idea: the print view sits on a drawn sheet of A4 paper, and the second one is a closer look at the top of that sheet.
+
+## Files
+
+`index.html`, `sw.js` and `CNAME`. The cache is named `resume-page-v1`; change that name when the page changes in a way the old copy must not keep.
