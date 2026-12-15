@@ -10,7 +10,7 @@ Every line on it is my own words, or comes from a public page of my church.
 
 ## Screen sizes
 
-The summary is hidden below 300 px wide, so a watch keeps its space for the jobs. The other text is the same at every size.
+The summary is hidden below 300 px wide, so a watch keeps its space for the jobs. On screens wider than 1600 px, the text grows to 24 px and the side margins grow with it.
 
 ## Phone sizes
 
