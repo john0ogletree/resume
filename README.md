@@ -10,18 +10,6 @@ Every line on it is my own words, or comes from a public page of my church.
 
 ## One page, every screen
 
-| | Watch, 200 × 200 | Phone, 390 × 852 | Tablet, 844 × 1080 |
-| --- | --- | --- | --- |
-| Light | <img src="https://media.jao.life/resume/watch-light.png" width="110" alt="Resume on a watch in light mode"> | <img src="https://media.jao.life/resume/phone-light.png" width="170" alt="Resume on a phone in light mode"> | <img src="https://media.jao.life/resume/tablet-light.png" width="240" alt="Resume on a tablet in light mode"> |
-| Dark | <img src="https://media.jao.life/resume/watch-dark.png" width="110" alt="Resume on a watch in dark mode"> | <img src="https://media.jao.life/resume/phone-dark.png" width="170" alt="Resume on a phone in dark mode"> | <img src="https://media.jao.life/resume/tablet-dark.png" width="240" alt="Resume on a tablet in dark mode"> |
-
-| | Laptop, 1280 × 800 | TV, 1920 × 1100 |
-| --- | --- | --- |
-| Light | <img src="https://media.jao.life/resume/laptop-light.png" width="400" alt="Resume on a laptop in light mode"> | <img src="https://media.jao.life/resume/tv-light.png" width="400" alt="Resume on a TV in light mode"> |
-| Dark | <img src="https://media.jao.life/resume/laptop-dark.png" width="400" alt="Resume on a laptop in dark mode"> | <img src="https://media.jao.life/resume/tv-dark.png" width="400" alt="Resume on a TV in dark mode"> |
-
-Each screen has a light and a dark shot, in a frame the size of that screen.
-
 The summary is hidden below 300 px wide, so a watch keeps its space for the jobs. The other text is the same at every size.
 
 ## Phone sizes
@@ -52,7 +40,7 @@ The shot above shows that A4 page as a sheet on a light desk, in a frame I drew.
 
 This is `resume/og.png` in the `media` repo, 1200 × 630. It is the image that other sites show when a link to resume.jao.life is shared.
 
-The screenshots live in the `media` repo, served at `media.jao.life`. They show the live page inside a frame drawn in Firefox at the size of each screen, once in light mode and once in dark mode. They are pictures of the page in a frame I drew, not photos of real devices.
+The phone pictures live in the `media` repo, served at `media.jao.life`. They show the live page on several phone sizes.
 
 The print shots follow the same idea: the print view sits on a drawn sheet of A4 paper, and the second one is a closer look at the top of that sheet.
 
