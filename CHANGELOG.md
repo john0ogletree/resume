@@ -4,6 +4,11 @@ Notable changes to resume.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-16
 
+### 01:40 UTC
+
+- Wrap the long email address on screens narrower than 240 px wide so the page does not scroll sideways at 200 × 200.
+- Bump the page cache to `resume-page-v4`.
+
 ### 00:32 UTC
 
 - Add a workflow that moves this repo's pointers in `privacy` and `media` (`resume-site`) when `main` changes, and note it in the README.

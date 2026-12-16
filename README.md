@@ -10,7 +10,7 @@ Every line on it is my own words, or comes from a public page of my church.
 
 ## Screen sizes
 
-The summary is hidden below 300 px wide, so a watch keeps its space for the jobs. On screens wider than 1600 px, the text grows to 24 px and the side margins grow with it.
+The summary is hidden below 300 px wide, so a watch keeps its space for the jobs. Below 240 px wide, the email address wraps inside the page so it does not push the page sideways. On screens wider than 1600 px, the text grows to 24 px and the side margins grow with it.
 
 ## Phone sizes
 
@@ -46,4 +46,4 @@ The print shots follow the same idea: the print view sits on a drawn sheet of A4
 
 ## Files
 
-`index.html`, `sw.js` and `CNAME`. The cache is named `resume-page-v2`; change that name when the page changes in a way the old copy must not keep.
+`index.html`, `sw.js` and `CNAME`. The cache is named `resume-page-v4`; change that name when the page changes in a way the old copy must not keep.
