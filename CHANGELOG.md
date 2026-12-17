@@ -4,6 +4,12 @@ Notable changes to resume.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-17
 
+### 19:40 UTC
+
+- Load the tab icon from `media.jao.life/resume/favicon.svg` instead of an inline data URL.
+- Allow `media.jao.life` in the content security policy for images.
+- Bump the page cache to v7.
+
 ### 19:15 UTC
 
 - Remove the data repo and its shared script. Put the email address, email note and Privacy policy link back in the page.
