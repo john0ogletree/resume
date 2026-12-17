@@ -4,6 +4,12 @@ Notable changes to resume.jao.life. Dates and times are UTC, newest first.
 
 ## 2026-12-17
 
+### 18:32 UTC
+
+- Add the global footer from data.jao.life and remove the local footer.
+- Keep the remote-work note above the footer and hide the global footer in print.
+- Bump the page cache to v5.
+
 ### 18:10 UTC
 
 - Remove the privacy and media submodules and the workflows that moved their pointers.
