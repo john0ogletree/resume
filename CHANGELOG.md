@@ -2,6 +2,13 @@
 
 Notable changes to resume.jao.life. Dates and times are UTC, newest first.
 
+## 2026-12-17
+
+### 18:10 UTC
+
+- Remove the privacy and media submodules and the workflows that moved their pointers.
+- Remove the README note about the submodules and pointer workflows.
+
 ## 2026-12-16
 
 ### 01:40 UTC
