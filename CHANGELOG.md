@@ -2,6 +2,12 @@
 
 Notable changes to resume.jao.life. Dates and times are UTC, newest first.
 
+## 2026-12-18
+
+### 00:05 UTC
+
+- The page text, spacing and side margins now scale with the screen width in a straight line.
+
 ## 2026-12-17
 
 ### 23:42 UTC
