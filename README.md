@@ -10,7 +10,7 @@ Every line on it is my own words, or comes from a public page of my church.
 
 ## Screen sizes
 
-The summary is hidden below 300 px wide, so a watch keeps its space for the jobs. Below 240 px wide, the email address wraps inside the page so it does not push the page sideways. On screens wider than 1600 px, the text grows to 24 px and the side margins grow with it.
+The summary is hidden below 300 px wide, so a watch keeps its space for the jobs. Below 240 px wide, the email address wraps inside the page so it does not push the page sideways. The text, spacing and side margins grow with the screen width, with no fixed top or bottom size.
 
 ## Phone sizes
 
