@@ -1,0 +1,32 @@
+/* Page styles for the resume page. */
+@layer base {
+  .page-resume { --bg: #fbfbfa; --surface: #ffffff; --surface-hover: #f1f1ef; --text: #17171a; --text-primary: #17171a; --text-secondary: #5c5c66; --muted: #5c5c66; --line: #e2e2e6; --accent: #1f5f4b; --pad: calc(5.30px + 2.641vw); }
+  @media (prefers-color-scheme: dark) {
+    .page-resume { --bg: #0a0a0a; --surface: #141414; --surface-hover: #1b1b1d; --text: #ededed; --text-primary: #ededed; --text-secondary: #9a9aa4; --muted: #9a9aa4; --line: #262626; --accent: #7fd0b0; }
+  }
+  @media print {
+    .page-resume { --bg: #ffffff; --surface: #ffffff; --border: #bbbbbb; --text: #000000; --text-primary: #000000; --text-secondary: #333333; --muted: #333333; --line: #bbbbbb; --accent: #000000; }
+  }
+}
+
+@layer utilities {
+  /* Resume page: wrap the email line on very narrow screens. */
+  @media (max-width: 239px) {
+    .page-resume .email-line {
+      max-width: 100%;
+      min-width: 0;
+    }
+
+    .page-resume .email-line > a {
+      max-width: 100%;
+      min-width: 0;
+      overflow-wrap: break-word;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+  }
+}
+
+@media print {
+  .page-resume { padding-bottom: 0 !important; }
+}
