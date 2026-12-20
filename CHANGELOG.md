@@ -1,179 +1,177 @@
 # Changelog
 
-Notable changes to resume.jao.life. Dates and times are UTC, newest first.
+Notable changes to resume.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
 ## 2026-12-18
 
-### 16:49 UTC
+### 11:49 ET
 
 - Switch the SVG tab icon to a dark tile with white art in dark mode.
 
-### 08:16 UTC
+### 03:16 ET
 
 - Use the new John Ogletree branded favicon, ICO fallback and app icons.
 - Mark the 192 px app icon as maskable too.
 
-### 01:55 UTC
+## 2026-12-17
+
+### 20:55 ET
 
 - Add a small ICO favicon fallback for old browsers, bookmarks and crawlers.
 - Bump the page cache to v9.
 
-### 01:04 UTC
+### 20:04 ET
 
 - Match the home screen and Apple touch icons to the new black J mark favicon.
 
-### 00:05 UTC
+### 19:05 ET
 
 - The page text, spacing and side margins now scale with the screen width in a straight line.
 
-## 2026-12-17
-
-### 23:42 UTC
+### 18:42 ET
 
 - Add phone and desktop screenshots to the web manifest, so the install prompt shows a preview of the resume.
 
-### 23:34 UTC
+### 18:34 ET
 
 - Add a web manifest and app icons, so the resume can be added to a phone home screen and open full screen.
 - Allow the manifest in the content security policy.
 - Bump the page cache to v8.
 
-### 19:40 UTC
+### 14:40 ET
 
 - Load the tab icon from `media.jao.life/resume/favicon.svg` instead of an inline data URL.
 - Allow `media.jao.life` in the content security policy for images.
 - Bump the page cache to v7.
 
-### 19:15 UTC
+### 14:15 ET
 
 - Remove the data repo and its shared script. Put the email address, email note and Privacy policy link back in the page.
 - Remove data.jao.life from the content security policy and stop caching the shared data files.
 - Bump the page cache to v6.
 
-### 18:32 UTC
+### 13:32 ET
 
 - Add the global footer from data.jao.life and remove the local footer.
 - Keep the remote-work note above the footer and hide the global footer in print.
 - Bump the page cache to v5.
 
-### 18:10 UTC
+### 13:10 ET
 
 - Remove the privacy and media submodules and the workflows that moved their pointers.
 - Remove the README note about the submodules and pointer workflows.
 
-## 2026-12-16
+## 2026-12-15
 
-### 01:40 UTC
+### 20:40 ET
 
 - Wrap the long email address on screens narrower than 240 px wide so the page does not scroll sideways at 200 × 200.
 - Bump the page cache to `resume-page-v4`.
 
-### 00:32 UTC
+### 19:32 ET
 
 - Add a workflow that moves this repo's pointers in `privacy` and `media` (`resume-site`) when `main` changes, and note it in the README.
 
-## 2026-12-15
-
-### 19:19 UTC
+### 14:19 ET
 
 - Add the privacy and media repos as git submodules at `privacy/` and `media/`.
 - Note the submodules in the README.
 
-### 19:06 UTC
+### 14:06 ET
 
 - Add a workflow that moves this repo's submodule pointer in the root repo as soon as `main` changes.
 
-### 18:38 UTC
+### 13:38 ET
 
 - Load the renamed shared stylesheet, `kernel.css`, and bump the page cache to v3.
 
-### 16:58 UTC
+### 11:58 ET
 
 - Let the text grow to 24 px and the side padding grow on screens wider than 1600 px.
 - Update the README screen sizes note.
 
-### 12:21 UTC
+### 07:21 ET
 
 - Remove the framed resume device pictures and footer shots from the media repo.
 - Update the media index and README to keep only the remaining phone and print pictures, and note that the pictures are static with no rebuild tool.
 - Remove the device picture links and rename the README heading to "Screen sizes".
 
-### 10:08 UTC
+### 05:08 ET
 
 - Load the email address, the temporary email note and the footer link from the shared data file at data.jao.life.
 - Allow data.jao.life in the content security policy and keep the shared data files for offline use in the service worker.
 
-### 10:01 UTC
+### 05:01 ET
 
 - Add the temporary email note next to the email address.
 
-### 09:44–10:05 UTC
+### 04:44–05:05 ET
 
 - Link to the privacy policy at privacy.jao.life in the footer.
 
-### 09:28–09:36 UTC
+### 04:28–04:36 ET
 
 - Add the tip card, the tip dialog and the EAS banner, and update the summary, footer and README to name those outside files.
 - Allow the banner and tip scripts, inline dialog styles and the banner reset script hash in the content security policy.
 - Clear the banner hide choice on each visit in the service worker and keep the tip card and banner off the printed page.
 
-### 09:10–09:20 UTC
+### 04:10–04:20 ET
 
 - Add a service worker and a content security policy hash so the page opens with no network.
 - Match the dark palette and font stack of the other sites, add theme-colour metas and remove the unused media preconnect.
 - Say "no tracking" in the footer and describe the worker in the README.
 
-### 05:26 UTC
+### 00:26 ET
 
 - Use utility classes in the resume page.
 
-### 04:34–04:41 UTC
+## 2026-12-14
+
+### 23:34–23:41 ET
 
 - Load the shared stylesheet and remove its version parameter.
 
 ## 2026-12-13
 
-### 17:09 UTC
+### 12:09 ET
 
 - Preconnect to the jao.life pages linked from the resume.
 
-## 2026-12-12
+## 2026-12-11
 
-### 00:46–00:57 UTC
+### 19:46–19:57 ET
 
 - Show a share card when the resume is shared.
 - Keep only the page and the README.
 
-## 2026-12-11
+## 2026-12-10
 
-### 02:38–02:50 UTC
+### 21:38–21:50 ET
 
 - Load the pictures from media.jao.life and say how to add a picture.
 - Show the page on six phone sizes and four Android sizes.
 
-### 02:02–02:32 UTC
+### 21:02–21:32 ET
 
 - Show the resume in a frame for each screen and the print view on a drawn sheet.
 - Give every screen a light and a dark shot, and keep the fold off the text in the shots.
 
-## 2026-12-10
-
-### 22:43–23:41 UTC
+### 17:43–18:41 ET
 
 - Add a README with screenshots of the page and the print view.
 - Add the contributing rules the other repo has.
 
-### 21:59–22:23 UTC
+### 16:59–17:23 ET
 
 - Cut lines that could not be backed up and correct the church details.
 - Fix the print bullets, keep 11:00 am together, and print the summary and volunteer intro too.
 
-### 21:05–21:30 UTC
+### 16:05–16:30 ET
 
 - Run the page and the text the full width of the screen.
 - Say what the no-outside-code rule means.
 
-### 18:44–20:58 UTC
+### 13:44–15:58 ET
 
 - Add the resume as one self-contained page with work, education, skills, languages and volunteer history.
 - Keep the detail line on a watch, list Brink POS, fit the print view on one A4 sheet, fix the printed volunteer text, add the COVID lines and say how to get in touch.
