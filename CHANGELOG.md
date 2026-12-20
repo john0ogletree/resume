@@ -4,6 +4,10 @@ Notable changes to resume.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-19
 
+### 23:48 ET
+
+- Use colon responsive class names on the resume page, such as `min-w-1600:pt-4`, `max-w-300:flex-col`, `print:inline`, `print:before-content-1` and `max-w-239:wrap-break-word`. The page looks the same. Bump the cache to `resume-page-v14`.
+
 ### 23:05 ET
 
 - Share more duplicate utility classes in `css.jao.life/kernel.css`, so the page uses fewer class names and the shared stylesheet is smaller. The page looks the same. Bump the cache to `resume-page-v13`.

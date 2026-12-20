@@ -46,4 +46,4 @@ The print shots follow the same idea: the print view sits on a drawn sheet of A4
 
 ## Files
 
-`index.html`, `sw.js`, `manifest.webmanifest` and `CNAME`. The page colours, narrow-screen email line and print rules (`.page-resume`) are utility classes in `kernel.css`. The cache is named `resume-page-v13`; change that name when the page changes in a way the old copy must not keep.
+`index.html`, `sw.js`, `manifest.webmanifest` and `CNAME`. The page colours, narrow-screen email line and print rules (`.page-resume`) are utility classes in `kernel.css`. The cache is named `resume-page-v14`; change that name when the page changes in a way the old copy must not keep.
