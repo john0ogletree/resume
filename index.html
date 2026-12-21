@@ -24,18 +24,23 @@
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life 'unsafe-inline'; img-src data: https://media.jao.life; script-src 'sha256-G7wrk1EMYhfZoVuIDWS+EoyCvNHIlrA3Jwhs5Wrs9mE=' 'sha256-HBZT28VOtei1bge9FwK8Ac+pVs/EJC5nTri4g4kA0dk=' https://banner.jao.life https://tip.jao.life; worker-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src https://css.jao.life 'unsafe-inline'; img-src data: https://media.jao.life; script-src https://css.jao.life 'sha256-G7wrk1EMYhfZoVuIDWS+EoyCvNHIlrA3Jwhs5Wrs9mE=' 'sha256-HBZT28VOtei1bge9FwK8Ac+pVs/EJC5nTri4g4kA0dk=' https://banner.jao.life https://tip.jao.life; worker-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="apple-touch-icon" href="https://media.jao.life/resume/apple-touch-icon.png">
 <link rel="icon" href="https://media.jao.life/resume/favicon.ico" sizes="32x32">
 <link rel="icon" type="image/svg+xml" href="https://media.jao.life/resume/favicon.svg" sizes="any">
 <link rel="stylesheet" href="https://css.jao.life/kernel.css">
+<script src="https://css.jao.life/site.js"></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"John Ogletree","url":"https://jao.life/","jobTitle":"Independent developer, designer and creator","email":"mailto:101508141507120520180505@proton.me","sameAs":["https://github.com/john0ogletree","https://bsky.app/profile/jao.life","https://facebook.com/John0ogletree","https://instagram.com/John0ogletree","https://threads.net/@John0ogletree","https://tiktok.com/@John0ogletree","https://x.com/John0ogletree","https://twitch.tv/John00ogletree"]}
+</script>
 </head>
 <body class="page-resume m-0 bg-bg text-text font-sans text-33 leading-9 font-smooth-1 wrap-1 min-w-1600:leading-5 print:text-38 print:leading-6 pb-1 print:pb-0">
 <main class="m-0 p-24 min-w-1600:pt-4 print:max-w-none print:p-0">
   <header class="mb-8">
     <h1 class="m-0 text-34 leading-10 tracking-5 max-w-300:text-37 print:text-39">John Ogletree</h1>
     <p class="role m-11 text-26 text-accent font-semibold print:text-35 print:mt-10">Developer and designer of small websites</p>
+    <p class="open-to-work m-12 text-33 text-muted"><b class="text-text font-semibold">Open to work:</b> remote roles, full-time or freelance.</p>
     <p class="contact m-12 flex flex-wrap gap-15 text-35 text-muted print:text-32 print:mt-11">
       <span class="email-line flex flex-wrap items-baseline gap-8 max-w-239:max-w-100pct max-w-239:min-w-0">
         <a href="mailto:101508141507120520180505@proton.me" class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7 display-1 p-26 min-h-6 pt-3 pb-4 print:no-underline print:min-h-0 print:p-27 motion-ok:transition-5 max-w-239:max-w-100pct max-w-239:min-w-0 max-w-239:wrap-break-word max-w-239:wrap-anywhere max-w-239:word-break-break-word">101508141507120520180505@proton.me</a>
@@ -310,8 +315,19 @@
 
   <footer class="mt-9 pt-2 border-t-3 text-muted text-29 print:mt-14 print:pt-5">
     <p class="m-15">Open to remote work, full-time or freelance. Write to me any time.</p>
-    <p class="m-15 print:hidden">This page has no analytics, no cookies and no tracking. Its only outside files are my shared stylesheet, the banner and the tip dialog, loaded only when you open it.</p>
-    <p class="m-15 print:hidden"><a class="text-text underline-offset-1 decoration-line hover-decoration-currentcolor focus-visible-outline-3 focus-visible-outline-offset-3 focus-visible-rounded-7" href="https://privacy.jao.life/">Privacy policy</a></p>
+    <div class="site-foot">
+      <p>About this site: jobs, volunteer work and school, on one page. No cookies, no accounts, no tracking. Its only outside files are my shared stylesheet and helper script, the banner and the tip dialog, loaded only when you open it. Your theme choice is saved in this browser only.</p>
+      <p>Updated December 20, 2026.</p>
+      <div class="foot-actions">
+        <button type="button" class="site-btn" data-print><span class="action-label">Save as PDF</span></button>
+        <button type="button" class="site-btn" data-copy="101508141507120520180505@proton.me" data-copied-label="Email copied"><span class="action-label">Copy email</span></button>
+      </div>
+      <nav class="foot-links" aria-label="Site links">
+        <a href="https://jao.life/">jao.life</a>
+        <a href="https://jao.life/updates/">Updates</a>
+        <a href="https://privacy.jao.life/">Privacy policy</a>
+      </nav>
+    </div>
   </footer>
 </main>
 

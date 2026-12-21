@@ -1,20 +1,24 @@
 // Keeps the resume page itself so it opens with no network.
 // The page has no tracking scripts; its styles and banner come from my own domains.
 
-const CACHE = 'resume-page-v14';
+const CACHE = 'resume-page-v15';
 const CSS = 'https://css.jao.life/kernel.css';
+const SITE = 'https://css.jao.life/site.js';
 const FILES = ['./', './index.html'];
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     const cache = await caches.open(CACHE);
     await cache.addAll(FILES);
-    // Keep the shared stylesheet too, so the page keeps its look offline.
-    // An opaque answer is enough; a failure here does not stop the page cache.
-    try {
-      const style = await fetch(CSS, { mode: 'no-cors', cache: 'no-cache' });
-      if (style.ok || style.type === 'opaque') await cache.put(CSS, style);
-    } catch (error) {}
+    // Keep the shared stylesheet and helper script too, so the page keeps
+    // its look and theme switch offline. An opaque answer is enough; a
+    // failure here does not stop the page cache.
+    for (const url of [CSS, SITE]) {
+      try {
+        const shared = await fetch(url, { mode: 'no-cors', cache: 'no-cache' });
+        if (shared.ok || shared.type === 'opaque') await cache.put(url, shared);
+      } catch (error) {}
+    }
     await self.skipWaiting();
   })());
 });
@@ -37,7 +41,7 @@ self.addEventListener('fetch', (event) => {
   // link. The cache second, so the page still opens with no link at all. The
   // shared stylesheet is asked for with 'no-cache', so a changed file shows on
   // the next visit.
-  const shared = request.url === CSS;
+  const shared = request.url === CSS || request.url === SITE;
   const network = shared
     ? fetch(request, { cache: 'no-cache' })
     : fetch(request);
