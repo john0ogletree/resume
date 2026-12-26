@@ -2,6 +2,12 @@
 
 Notable changes to resume.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-26
+
+### 17:15 ET
+
+- Keep the Languages pairs in two columns below 300 px wide. Remove the `max-w-300` stacking classes from the list, bump the cache to `resume-page-v18` and update the README.
+
 ## 2026-12-24
 
 ### 18:20 ET

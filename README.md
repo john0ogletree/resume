@@ -10,7 +10,7 @@ Every line on it is my own words, or comes from a public page of my church.
 
 ## Screen sizes
 
-The summary is hidden below 300 px wide, so a watch keeps its space for the jobs. Below 240 px wide, the email address wraps inside the page so it does not push the page sideways. The text, spacing and side margins grow with the screen width, with no fixed top or bottom size.
+The summary is hidden below 300 px wide, so a watch keeps its space for the jobs. The Languages pairs keep two columns at every width. Below 240 px wide, the email address wraps inside the page so it does not push the page sideways. The text, spacing and side margins grow with the screen width, with no fixed top or bottom size.
 
 ## Phone sizes
 
@@ -46,4 +46,4 @@ The print shots follow the same idea: the print view sits on a drawn sheet of A4
 
 ## Files
 
-`index.html`, `sw.js`, `manifest.webmanifest`, `404.html` and `CNAME`. The page colours, narrow-screen email line and print rules (`.page-resume`) are utility classes in `kernel.css`. The cache is named `resume-page-v17`; change that name when the page changes in a way the old copy must not keep.
+`index.html`, `sw.js`, `manifest.webmanifest`, `404.html` and `CNAME`. The page colours, narrow-screen email line and print rules (`.page-resume`) are utility classes in `kernel.css`. The cache is named `resume-page-v18`; change that name when the page changes in a way the old copy must not keep.
