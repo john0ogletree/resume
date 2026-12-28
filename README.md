@@ -24,7 +24,7 @@ You can read it on a watch, phone, tablet, computer, or TV, and it prints on one
 ## What this site is
 
 The site uses three files: `index.html`, `sw.js`, and `manifest.webmanifest`.
-It has no analytics, no cookies, no scripts from other sites, and no font files.
+It has no analytics, no cookies, no scripts from other companies, and no font files.
 Its styles come from the shared style sheet at `css.jao.life`, with the resume page colours, narrow-screen email line, and print rules in `.page-resume`.
 
 The tab icon and home-screen icons are in the `media` repo at `media.jao.life/resume/`.
