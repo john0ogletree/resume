@@ -31,7 +31,7 @@ The tab icon and home-screen icons are in the `media` repo at `media.jao.life/re
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
 The web manifest lets a visitor add the resume to a phone home screen and open it full screen. The install prompt shows a preview of the page.
 
-The page loads the shared helper script from `js.jao.life/site.js?v=1`, the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it.
+The page loads the shared helper script from `js.jao.life/site.js?v=2`, the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it.
 The helper script adds the **Auto**, **Light**, and **Dark** buttons to the footer. It saves the theme choice in this browser only, in local storage under `jao-theme`.
 
 A service worker keeps the page, the shared style sheet, and the helper script in the browser, so the page also opens with no network. It clears the banner's saved hide choice, so the strip shows again on each visit.
@@ -87,7 +87,7 @@ The print shots follow the same idea: the print view sits on a drawn sheet of A4
 ## Files
 
 - `index.html` — the resume page.
-- `sw.js` — the offline helper. The saved copy is named `resume-page-v19`. Change that name when the page changes in a way the old copy must not keep.
+- `sw.js` — the offline helper. The saved copy is named `resume-page-v20`. Change that name when the page changes in a way the old copy must not keep.
 - `manifest.webmanifest` — the web manifest. It gives the page its name, colours, icons, and screenshots for the home screen.
 - `404.html` — the shared not-found page.
 - `CNAME` — the file that holds the site's web address for GitHub Pages.
