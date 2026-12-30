@@ -4,6 +4,10 @@ Notable changes to resume.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-30
 
+### 16:31 ET
+
+- Move the phone, print, screenshot, and share card pictures into single-file repos, update links and manifest screenshots, and bump the page cache to `resume-page-v27`.
+
 ### 15:34 ET
 
 - Update the Bluesky profile links in `index.html` to the new handle `john0ogletree.bsky.social`, bump the saved copy to `resume-page-v26`, and update the README.

@@ -52,42 +52,42 @@ The text, spacing, and side margins grow with the screen width.
 
 ## Phone sizes
 
-<img src="https://john0ogletree.github.io/media/resume/phones.png" width="760" alt="The resume on six phone sizes, from the iPhone 4 to the Surface Duo">
+<img src="https://john0ogletree.github.io/resume-phones/phones.png" width="760" alt="The resume on six phone sizes, from the iPhone 4 to the Surface Duo">
 
 iPhone 4 (320 × 480), iPhone SE (375 × 667), iPhone 15 (393 × 852), iPhone 15 Pro Max (430 × 932), Galaxy Z Flip (415 × 1015), and Surface Duo (540 × 720).
 Every phone is drawn at the same scale, so a 320 px phone looks smaller than a 540 px phone.
 
 ## Android sizes
 
-<img src="https://john0ogletree.github.io/media/resume/phones-android.png" width="760" alt="The resume on four Android phone sizes">
+<img src="https://john0ogletree.github.io/resume-phones-android/phones-android.png" width="760" alt="The resume on four Android phone sizes">
 
 Galaxy S23 (360 × 780), Pixel 8 (412 × 915), Pixel 8 Pro (448 × 998), and OnePlus 11 (412 × 919).
 The Pixel 8 and the OnePlus 11 are 4 px apart, so they look the same here.
 
 ## Print
 
-<img src="https://john0ogletree.github.io/media/resume/print-a4.png" width="520" alt="The print view on one A4 page">
+<img src="https://john0ogletree.github.io/resume-print-a4/print-a4.png" width="520" alt="The print view on one A4 page">
 
 On paper, the page becomes plain text. The volunteer blocks run in two columns, and the short descriptions stay in place.
 With 12 mm margins, the page takes 1010 px of the 1032 px that fit on A4. It stays on one page with 22 px to spare.
 
 The picture above shows that A4 page as a sheet on a light desk, in a frame I drew. The next one shows the top of the same sheet, closer, so you can read the small text.
 
-<img src="https://john0ogletree.github.io/media/resume/print-head.png" width="520" alt="Top of the printed sheet">
+<img src="https://john0ogletree.github.io/resume-print-head/print-head.png" width="520" alt="Top of the printed sheet">
 
 ## Share card
 
-<img src="https://john0ogletree.github.io/media/resume/og.png" width="520" alt="The share card for the page">
+<img src="https://john0ogletree.github.io/resume-og/og.png" width="520" alt="The share card for the page">
 
-This is `resume/og.png` in the `media` repo, 1200 × 630. It is the picture that other sites show when a link to john0ogletree.github.io/resume is shared.
+This is `og.png` in the `resume-og` repo, 1200 × 630. It is the picture that other sites show when a link to john0ogletree.github.io/resume is shared.
 
-The phone pictures live in the `media` repo at `john0ogletree.github.io/media`. They show the live page on several phone sizes.
+The phone pictures live in the single-image repos `resume-phones` and `resume-phones-android` at `john0ogletree.github.io/resume-phones` and `john0ogletree.github.io/resume-phones-android`, and the install screenshots are in `resume-screenshot-phone` and `resume-screenshot-wide`. They show the live page on several phone sizes.
 The print shots follow the same idea: the print view sits on a drawn sheet of A4 paper, and the second one is a closer look at the top of that sheet.
 
 ## Files
 
 - `index.html` — the resume page.
-- `sw.js` — the offline helper. The saved copy is named `resume-page-v26`. Change that name when the page changes in a way the old copy must not keep.
+- `sw.js` — the offline helper. The saved copy is named `resume-page-v27`. Change that name when the page changes in a way the old copy must not keep.
 - `manifest.webmanifest` — the web manifest. It gives the page its name, colours, icons, and screenshots for the home screen.
 - `404.html` — the shared not-found page.
 
