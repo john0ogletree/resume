@@ -4,6 +4,10 @@ Notable changes to resume.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-30
 
+### 15:34 ET
+
+- Update the Bluesky profile links in `index.html` to the new handle `john0ogletree.bsky.social`, bump the saved copy to `resume-page-v26`, and update the README.
+
 ### 14:38 ET
 
 - Update the remaining jao.life labels and description text to use the GitHub Pages addresses, and bump the saved copy to `resume-page-v25`.
