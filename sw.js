@@ -1,9 +1,9 @@
 // Keeps the resume page itself so it opens with no network.
 // The page has no tracking scripts; its styles and banner come from my own domains.
 
-const CACHE = 'resume-page-v20';
+const CACHE = 'resume-page-v19';
 const CSS = 'https://css.jao.life/kernel.css';
-const SITE = 'https://js.jao.life/site.js?v=2';
+const SITE = 'https://js.jao.life/site.js?v=1';
 const FILES = ['./', './index.html'];
 
 self.addEventListener('install', (event) => {
