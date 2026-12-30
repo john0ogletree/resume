@@ -87,7 +87,7 @@ The print shots follow the same idea: the print view sits on a drawn sheet of A4
 ## Files
 
 - `index.html` — the resume page.
-- `sw.js` — the offline helper. The saved copy is named `resume-page-v23`. Change that name when the page changes in a way the old copy must not keep.
+- `sw.js` — the offline helper. The saved copy is named `resume-page-v24`. Change that name when the page changes in a way the old copy must not keep.
 - `manifest.webmanifest` — the web manifest. It gives the page its name, colours, icons, and screenshots for the home screen.
 - `404.html` — the shared not-found page.
 
