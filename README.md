@@ -36,7 +36,7 @@ The helper script adds the **Auto**, **Light**, and **Dark** buttons to the foot
 
 A service worker keeps the page, the shared and page style sheets, and the helper script in the browser, so the page also opens with no network. It clears the banner's saved hide choice, so the strip shows again on each visit.
 
-The footer has an About note, the updated date, a **Save as PDF** button, a **Copy email** button, and links to `jao.life`, `john0ogletree.github.io/updates`, and `john0ogletree.github.io/privacy`.
+The footer has an About note, the updated date, a **Save as PDF** button, a **Copy email** button, and links to `john0ogletree.github.io/Link-in-bio`, `john0ogletree.github.io/updates`, and `john0ogletree.github.io/privacy`.
 A small profile block in the page head helps search engines list the page.
 The tip card, banner, and footer helper block stay off the printed page. The open-to-work line still prints. The email line carries the temporary email note.
 The 404 page is a copy of the shared `css/404.html`.
@@ -87,7 +87,7 @@ The print shots follow the same idea: the print view sits on a drawn sheet of A4
 ## Files
 
 - `index.html` — the resume page.
-- `sw.js` — the offline helper. The saved copy is named `resume-page-v24`. Change that name when the page changes in a way the old copy must not keep.
+- `sw.js` — the offline helper. The saved copy is named `resume-page-v25`. Change that name when the page changes in a way the old copy must not keep.
 - `manifest.webmanifest` — the web manifest. It gives the page its name, colours, icons, and screenshots for the home screen.
 - `404.html` — the shared not-found page.
 

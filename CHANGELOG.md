@@ -4,6 +4,10 @@ Notable changes to resume.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-30
 
+### 14:38 ET
+
+- Update the remaining jao.life labels and description text to use the GitHub Pages addresses, and bump the saved copy to `resume-page-v25`.
+
 ### 13:58 ET
 
 - Update the content security policy inline script hashes after the GitHub Pages URL change, and bump the saved copy to `resume-page-v24`.
