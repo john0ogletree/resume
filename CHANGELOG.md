@@ -4,6 +4,10 @@ Notable changes to resume.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-30
 
+### 12:18 ET
+
+- Replace utility classes on the resume page with semantic component names and bump the saved copy to `resume-page-v21`.
+
 ### 10:01 ET
 
 - Load the page style sheet `resume.css` from `css.jao.life` after `kernel.css`, keep it in the service worker, and bump the saved copy to `resume-page-v20`.
