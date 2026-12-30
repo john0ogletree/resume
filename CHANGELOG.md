@@ -4,6 +4,10 @@ Notable changes to resume.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2026-12-29
 
+### 23:11 ET
+
+- Restore the tip card title line height and update the content security policy hash for the inline tip loader.
+
 ### 18:14 ET
 
 - Use utility classes only for the shared footer, buttons, work-in-progress notice, 404 page and banner host; remove the old class hooks from the markup and script, load `site.js?v=2`, and bump the cache to `resume-page-v20`.
