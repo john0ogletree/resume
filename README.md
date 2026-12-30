@@ -25,7 +25,7 @@ You can read it on a watch, phone, tablet, computer, or TV, and it prints on one
 
 The site uses three files: `index.html`, `sw.js`, and `manifest.webmanifest`.
 It has no analytics, no cookies, no scripts from other companies, and no font files.
-Its styles come from the shared style sheet at `css.jao.life`, with the resume page colours, narrow-screen email line, and print rules in `.page-resume`.
+Its styles come from `kernel.css` and `resume.css` at `css.jao.life`. The resume page colours, narrow-screen email line, and print rules are in `resume.css`.
 
 The tab icon and home-screen icons are in the `media` repo at `media.jao.life/resume/`.
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
@@ -34,7 +34,7 @@ The web manifest lets a visitor add the resume to a phone home screen and open i
 The page loads the shared helper script from `js.jao.life/site.js?v=1`, the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it.
 The helper script adds the **Auto**, **Light**, and **Dark** buttons to the footer. It saves the theme choice in this browser only, in local storage under `jao-theme`.
 
-A service worker keeps the page, the shared style sheet, and the helper script in the browser, so the page also opens with no network. It clears the banner's saved hide choice, so the strip shows again on each visit.
+A service worker keeps the page, the shared and page style sheets, and the helper script in the browser, so the page also opens with no network. It clears the banner's saved hide choice, so the strip shows again on each visit.
 
 The footer has an About note, the updated date, a **Save as PDF** button, a **Copy email** button, and links to `jao.life`, `updates.jao.life`, and `privacy.jao.life`.
 A small profile block in the page head helps search engines list the page.
@@ -87,7 +87,7 @@ The print shots follow the same idea: the print view sits on a drawn sheet of A4
 ## Files
 
 - `index.html` — the resume page.
-- `sw.js` — the offline helper. The saved copy is named `resume-page-v19`. Change that name when the page changes in a way the old copy must not keep.
+- `sw.js` — the offline helper. The saved copy is named `resume-page-v20`. Change that name when the page changes in a way the old copy must not keep.
 - `manifest.webmanifest` — the web manifest. It gives the page its name, colours, icons, and screenshots for the home screen.
 - `404.html` — the shared not-found page.
 - `CNAME` — the file that holds the site's web address for GitHub Pages.
