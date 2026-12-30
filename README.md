@@ -1,6 +1,6 @@
 # Resume
 
-My resume at [resume.jao.life](https://resume.jao.life).
+My resume at [john0ogletree.github.io/resume](https://john0ogletree.github.io/resume).
 
 ## In plain words
 
@@ -25,18 +25,18 @@ You can read it on a watch, phone, tablet, computer, or TV, and it prints on one
 
 The site uses three files: `index.html`, `sw.js`, and `manifest.webmanifest`.
 It has no analytics, no cookies, no scripts from other companies, and no font files.
-Its styles come from `kernel.css` and `resume.css` at `css.jao.life`. The resume page colours, narrow-screen email line, and print rules are in `resume.css`.
+Its styles come from `kernel.css` and `resume.css` at `john0ogletree.github.io/css`. The resume page colours, narrow-screen email line, and print rules are in `resume.css`.
 
-The tab icon and home-screen icons are in the `icon` repo at `icon.jao.life/resume/`.
+The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.github.io/icon/resume/`.
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
 The web manifest lets a visitor add the resume to a phone home screen and open it full screen. The install prompt shows a preview of the page.
 
-The page loads the shared helper script from `js.jao.life/site.js?v=1`, the common banner from `banner.jao.life`, and its tip dialog from `tip.jao.life` only when you open it.
+The page loads the shared helper script from `john0ogletree.github.io/js/site.js?v=1`, the common banner from `john0ogletree.github.io/banner`, and its tip dialog from `john0ogletree.github.io/Tip` only when you open it.
 The helper script adds the **Auto**, **Light**, and **Dark** buttons to the footer. It saves the theme choice in this browser only, in local storage under `jao-theme`.
 
 A service worker keeps the page, the shared and page style sheets, and the helper script in the browser, so the page also opens with no network. It clears the banner's saved hide choice, so the strip shows again on each visit.
 
-The footer has an About note, the updated date, a **Save as PDF** button, a **Copy email** button, and links to `jao.life`, `updates.jao.life`, and `privacy.jao.life`.
+The footer has an About note, the updated date, a **Save as PDF** button, a **Copy email** button, and links to `jao.life`, `john0ogletree.github.io/updates`, and `john0ogletree.github.io/privacy`.
 A small profile block in the page head helps search engines list the page.
 The tip card, banner, and footer helper block stay off the printed page. The open-to-work line still prints. The email line carries the temporary email note.
 The 404 page is a copy of the shared `css/404.html`.
@@ -52,45 +52,44 @@ The text, spacing, and side margins grow with the screen width.
 
 ## Phone sizes
 
-<img src="https://media.jao.life/resume/phones.png" width="760" alt="The resume on six phone sizes, from the iPhone 4 to the Surface Duo">
+<img src="https://john0ogletree.github.io/media/resume/phones.png" width="760" alt="The resume on six phone sizes, from the iPhone 4 to the Surface Duo">
 
 iPhone 4 (320 × 480), iPhone SE (375 × 667), iPhone 15 (393 × 852), iPhone 15 Pro Max (430 × 932), Galaxy Z Flip (415 × 1015), and Surface Duo (540 × 720).
 Every phone is drawn at the same scale, so a 320 px phone looks smaller than a 540 px phone.
 
 ## Android sizes
 
-<img src="https://media.jao.life/resume/phones-android.png" width="760" alt="The resume on four Android phone sizes">
+<img src="https://john0ogletree.github.io/media/resume/phones-android.png" width="760" alt="The resume on four Android phone sizes">
 
 Galaxy S23 (360 × 780), Pixel 8 (412 × 915), Pixel 8 Pro (448 × 998), and OnePlus 11 (412 × 919).
 The Pixel 8 and the OnePlus 11 are 4 px apart, so they look the same here.
 
 ## Print
 
-<img src="https://media.jao.life/resume/print-a4.png" width="520" alt="The print view on one A4 page">
+<img src="https://john0ogletree.github.io/media/resume/print-a4.png" width="520" alt="The print view on one A4 page">
 
 On paper, the page becomes plain text. The volunteer blocks run in two columns, and the short descriptions stay in place.
 With 12 mm margins, the page takes 1010 px of the 1032 px that fit on A4. It stays on one page with 22 px to spare.
 
 The picture above shows that A4 page as a sheet on a light desk, in a frame I drew. The next one shows the top of the same sheet, closer, so you can read the small text.
 
-<img src="https://media.jao.life/resume/print-head.png" width="520" alt="Top of the printed sheet">
+<img src="https://john0ogletree.github.io/media/resume/print-head.png" width="520" alt="Top of the printed sheet">
 
 ## Share card
 
-<img src="https://media.jao.life/resume/og.png" width="520" alt="The share card for the page">
+<img src="https://john0ogletree.github.io/media/resume/og.png" width="520" alt="The share card for the page">
 
-This is `resume/og.png` in the `media` repo, 1200 × 630. It is the picture that other sites show when a link to resume.jao.life is shared.
+This is `resume/og.png` in the `media` repo, 1200 × 630. It is the picture that other sites show when a link to john0ogletree.github.io/resume is shared.
 
-The phone pictures live in the `media` repo at `media.jao.life`. They show the live page on several phone sizes.
+The phone pictures live in the `media` repo at `john0ogletree.github.io/media`. They show the live page on several phone sizes.
 The print shots follow the same idea: the print view sits on a drawn sheet of A4 paper, and the second one is a closer look at the top of that sheet.
 
 ## Files
 
 - `index.html` — the resume page.
-- `sw.js` — the offline helper. The saved copy is named `resume-page-v22`. Change that name when the page changes in a way the old copy must not keep.
+- `sw.js` — the offline helper. The saved copy is named `resume-page-v23`. Change that name when the page changes in a way the old copy must not keep.
 - `manifest.webmanifest` — the web manifest. It gives the page its name, colours, icons, and screenshots for the home screen.
 - `404.html` — the shared not-found page.
-- `CNAME` — the file that holds the site's web address for GitHub Pages.
 
 The page shows the work-in-progress notice under the header, hidden in print, and in the footer.
 The site has no build step, no ready-made code packages, and no server.

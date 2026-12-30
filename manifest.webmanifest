@@ -2,20 +2,20 @@
   "name": "John Ogletree — Resume",
   "short_name": "Resume",
   "description": "Resume of John Ogletree: developer and designer of small, fast, private websites. Service work 2022 to 2025. Open to remote work.",
-  "start_url": "/",
-  "scope": "/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#0a0a0a",
   "theme_color": "#0a0a0a",
   "icons": [
     {
-      "src": "https://icon.jao.life/resume/icon-192.png",
+      "src": "https://john0ogletree.github.io/icon/resume/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "https://icon.jao.life/resume/icon-512.png",
+      "src": "https://john0ogletree.github.io/icon/resume/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
@@ -23,14 +23,14 @@
   ],
   "screenshots": [
     {
-      "src": "https://media.jao.life/resume/screenshot-phone.png",
+      "src": "https://john0ogletree.github.io/media/resume/screenshot-phone.png",
       "sizes": "780x1688",
       "type": "image/png",
       "form_factor": "narrow",
       "label": "The resume on a phone"
     },
     {
-      "src": "https://media.jao.life/resume/screenshot-wide.png",
+      "src": "https://john0ogletree.github.io/media/resume/screenshot-wide.png",
       "sizes": "1280x800",
       "type": "image/png",
       "form_factor": "wide",
