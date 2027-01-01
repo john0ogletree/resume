@@ -2,6 +2,12 @@
 
 Notable changes to resume.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2027-01-01
+
+### 00:50 ET
+
+- Remove Chime from the Tip project text, the Payments skill list, and the tip card. Bump the page cache to `resume-page-v28`.
+
 ## 2026-12-30
 
 ### 16:31 ET
