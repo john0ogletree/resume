@@ -1,7 +1,7 @@
 // Keeps the resume page itself so it opens with no network.
 // The page has no tracking scripts; its styles and banner come from my own domains.
 
-const CACHE = 'resume-page-v28';
+const CACHE = 'resume-page-v29';
 const CSS = 'https://john0ogletree.github.io/css/kernel.css';
 const PAGE_CSS = 'https://john0ogletree.github.io/css/resume.css';
 const SITE = 'https://john0ogletree.github.io/js/site.js?v=1';

@@ -31,8 +31,9 @@ The tab icon and home-screen icons are in the `icon` repo at `john0ogletree.gith
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
 The web manifest lets a visitor add the resume to a phone home screen and open it full screen. The install prompt shows a preview of the page.
 
-The page loads the shared helper script from `john0ogletree.github.io/js/site.js?v=1`, the common banner from `john0ogletree.github.io/banner`, and its tip dialog from `john0ogletree.github.io/Tip` only when you open it.
+The page loads the shared helper script from `john0ogletree.github.io/js/site.js?v=1`, the common banner from `john0ogletree.github.io/banner`, the shared search box from `john0ogletree.github.io/search/search.embed.js`, and its tip dialog from `john0ogletree.github.io/Tip` only when you open it.
 The helper script adds the **Auto**, **Light**, and **Dark** buttons to the footer. It saves the theme choice in this browser only, in local storage under `jao-theme`.
+The search box highlights matching words on the page and keeps nothing.
 
 A service worker keeps the page, the shared and page style sheets, and the helper script in the browser, so the page also opens with no network. It clears the banner's saved hide choice, so the strip shows again on each visit.
 
@@ -87,7 +88,7 @@ The print shots follow the same idea: the print view sits on a drawn sheet of A4
 ## Files
 
 - `index.html` — the resume page.
-- `sw.js` — the offline helper. The saved copy is named `resume-page-v28`. Change that name when the page changes in a way the old copy must not keep.
+- `sw.js` — the offline helper. The saved copy is named `resume-page-v29`. Change that name when the page changes in a way the old copy must not keep.
 - `manifest.webmanifest` — the web manifest. It gives the page its name, colours, icons, and screenshots for the home screen.
 - `404.html` — the shared not-found page.
 

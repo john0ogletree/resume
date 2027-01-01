@@ -4,6 +4,10 @@ Notable changes to resume.jao.life. Dates and times are Eastern Time (Augusta, G
 
 ## 2027-01-01
 
+### 17:30 ET
+
+- Add the shared search box from `search.embed.js`. It highlights matching words on the page. Bump the page cache to `resume-page-v29`.
+
 ### 00:50 ET
 
 - Remove Chime from the Tip project text, the Payments skill list, and the tip card. Bump the page cache to `resume-page-v28`.
